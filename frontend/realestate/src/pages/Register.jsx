@@ -35,7 +35,7 @@ function Register() {
     try {
 
       await axios.post(
-        "http://localhost:5000/api/auth/register",
+        "mongodb+srv://deepak03052008_db_user:12345678ABCDE@cluster0.kqkhcqo.mongodb.net/",
         formData
       );
 
