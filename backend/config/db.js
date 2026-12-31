@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const connectDB = async () => {
   try {
     await mongoose.connect(
-      "mongodb://localhost:27017/real_estate_db"
+      "//deepak03052008_db_user:12345678ABCDE@cluster0.kqkhcqo.mongodb.net/"
     );
 
     console.log("MongoDB Connected Successfully");
