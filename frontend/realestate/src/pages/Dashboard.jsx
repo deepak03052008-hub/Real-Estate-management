@@ -32,13 +32,9 @@ function Dashboard() {
 
       <div className="dashboard-header">
 
-        <h1>
-          Real Estate Management Portal
-        </h1>
+        <h1>Real Estate Management Portal</h1>
 
-        <p>
-          Property Management Dashboard
-        </p>
+        <p>Property Management Dashboard</p>
 
         <button
           className="add-property-btn"
@@ -51,92 +47,38 @@ function Dashboard() {
 
       <div className="dashboard-cards">
 
-        {/* TOTAL */}
-
         <div className="dashboard-card total-card">
-
-          <div className="card-icon">
-            🏠
-          </div>
+          <div className="card-icon">🏠</div>
 
           <div className="card-content">
-
-            <h3>
-              Total Properties
-            </h3>
-
-            <h2>
-              {counts.total}
-            </h2>
-
-            <p>
-              All Properties
-            </p>
-
+            <h3>Total Properties</h3>
+            <h2>{counts.total}</h2>
+            <p>All Properties</p>
           </div>
-
         </div>
-
-
-        {/* AVAILABLE */}
 
         <div
           className="dashboard-card available-card"
-          onClick={() =>
-            navigate("/available-properties")
-          }
-          style={{
-            cursor: "pointer",
-          }}
+          onClick={() => navigate("/available-properties")}
+          style={{ cursor: "pointer" }}
         >
-
-          <div className="card-icon">
-            ✓
-          </div>
+          <div className="card-icon">✓</div>
 
           <div className="card-content">
-
-            <h3>
-              Available Properties
-            </h3>
-
-            <h2>
-              {counts.available}
-            </h2>
-
-            <p>
-              Click to view available
-            </p>
-
+            <h3>Available Properties</h3>
+            <h2>{counts.available}</h2>
+            <p>Click to view available</p>
           </div>
-
         </div>
 
-
-        {/* SOLD */}
-
         <div className="dashboard-card sold-card">
-
-          <div className="card-icon">
-            ✓
-          </div>
+          <div className="card-icon">✓</div>
 
           <div className="card-content">
-
-            <h3>
-              Sold Properties
-            </h3>
-
-            <h2>
-              {counts.sold}
-            </h2>
-
-            <p>
-              Successfully Sold
-            </p>
-
+            <h3>Sold Properties</h3>
+            <h2>{counts.sold}</h2>
+            <p>Successfully Sold</p>
           </div>
-
         </div>
 
       </div>

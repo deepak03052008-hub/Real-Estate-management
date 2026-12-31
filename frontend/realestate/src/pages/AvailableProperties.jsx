@@ -39,7 +39,7 @@ function AvailableProperties() {
         </h1>
 
         <p>
-          Properties available for purchase
+          Properties currently available
         </p>
 
         <button
@@ -51,7 +51,6 @@ function AvailableProperties() {
 
       </div>
 
-
       {loading ? (
 
         <div className="property-message">
@@ -62,6 +61,7 @@ function AvailableProperties() {
 
         <div className="property-message">
           <h2>No Available Properties</h2>
+
           <p>
             No properties are currently available.
           </p>
@@ -122,17 +122,32 @@ function AvailableProperties() {
                   {property.description}
                 </p>
 
+                {/* Enquiry Button */}
                 <button
-                  className="buy-property-btn"
+                  className="enquiry-btn"
                   onClick={() =>
-                    navigate("/buy-property", {
+                    navigate("/enquiry", {
                       state: {
                         property: property,
                       },
                     })
                   }
                 >
-                  Buy
+                  Enquiry Form
+                </button>
+
+                {/* Booking Button */}
+                <button
+                  className="booking-btn"
+                  onClick={() =>
+                    navigate("/booking", {
+                      state: {
+                        property: property,
+                      },
+                    })
+                  }
+                >
+                  Booking Form
                 </button>
 
               </div>

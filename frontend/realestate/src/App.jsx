@@ -10,6 +10,8 @@ import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
 import AddProperty from "./pages/AddProperty";
 import AvailableProperties from "./pages/AvailableProperties";
+import EnquiryForm from "./pages/EnquiryForm";
+import BookingForm from "./pages/BookingForm";
 
 import "./App.css";
 
@@ -19,43 +21,48 @@ function App() {
 
       <Routes>
 
-        {/* Default Page */}
         <Route
           path="/"
           element={<Navigate to="/register" />}
         />
 
-        {/* Register */}
         <Route
           path="/register"
           element={<Register />}
         />
 
-        {/* Login */}
         <Route
           path="/login"
           element={<Login />}
         />
 
-        {/* Dashboard */}
         <Route
           path="/dashboard"
           element={<Dashboard />}
         />
 
-        {/* Add Property */}
         <Route
           path="/add-property"
           element={<AddProperty />}
         />
 
-        {/* Available Properties */}
         <Route
           path="/available-properties"
           element={<AvailableProperties />}
         />
 
-        {/* Unknown URL */}
+        {/* Enquiry Form */}
+        <Route
+          path="/enquiry"
+          element={<EnquiryForm />}
+        />
+
+        {/* Booking Form */}
+        <Route
+          path="/booking"
+          element={<BookingForm />}
+        />
+
         <Route
           path="*"
           element={<Navigate to="/register" />}
