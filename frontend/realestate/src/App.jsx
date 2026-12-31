@@ -11,7 +11,6 @@ import Dashboard from "./pages/Dashboard";
 import AddProperty from "./pages/AddProperty";
 import AvailableProperties from "./pages/AvailableProperties";
 import EnquiryForm from "./pages/EnquiryForm";
-import BookingForm from "./pages/BookingForm";
 
 import "./App.css";
 
@@ -55,12 +54,6 @@ function App() {
         <Route
           path="/enquiry"
           element={<EnquiryForm />}
-        />
-
-        {/* Booking Form */}
-        <Route
-          path="/booking"
-          element={<BookingForm />}
         />
 
         <Route
