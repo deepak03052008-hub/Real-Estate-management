@@ -3,7 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 
 function Register() {
-
   const navigate = useNavigate();
 
   const [formData, setFormData] = useState({
@@ -15,57 +14,41 @@ function Register() {
 
   const [error, setError] = useState("");
 
-
   const handleChange = (e) => {
-
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
     });
-
   };
 
-
   const handleSubmit = async (e) => {
-
     e.preventDefault();
-
     setError("");
 
     try {
-
       await axios.post(
-        "await axios.post(
-  "http://localhost:5000/api/auth/register",
-  formData
-);",
+        "http://localhost:5000/api/auth/register",
         formData
       );
 
-
       navigate("/login");
-
     } catch (error) {
+      console.error("Registration Error:", error);
 
       setError(
         error.response?.data?.message ||
-        "Registration failed"
+          "Registration failed"
       );
-
     }
-
   };
-
 
   return (
     <div className="auth-container">
-
       <div className="auth-box">
 
         <h1>Real Estate Portal</h1>
 
         <h2>Create Account</h2>
-
 
         {error && (
           <p
@@ -78,7 +61,6 @@ function Register() {
             {error}
           </p>
         )}
-
 
         <form onSubmit={handleSubmit}>
 
@@ -93,7 +75,6 @@ function Register() {
             required
           />
 
-
           <label>Email</label>
 
           <input
@@ -104,7 +85,6 @@ function Register() {
             onChange={handleChange}
             required
           />
-
 
           <label>Phone Number</label>
 
@@ -117,7 +97,6 @@ function Register() {
             required
           />
 
-
           <label>Password</label>
 
           <input
@@ -129,24 +108,20 @@ function Register() {
             required
           />
 
-
           <button type="submit">
             Register
           </button>
 
         </form>
 
-
         <p>
           Already have an account?{" "}
-
           <Link to="/login">
             Login
           </Link>
         </p>
 
       </div>
-
     </div>
   );
 }
